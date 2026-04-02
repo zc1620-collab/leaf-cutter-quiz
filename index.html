@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML5 Boilerplate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<style></style>
+
+<body>
+  <div class="container">
+    <div id="startScreen" class="screen">
+    <h1>Leaf Cutter Ants 🐜🍃</h1>
+    <h2>Learn more about the coolest ants in nature!</h2>
+    <img class="logo" src="https://cdn.britannica.com/78/235978-050-334DA660/Leafcutter-ants-carrying-leafs-over-a-branch-all-working-together.jpg"/>
+    <button id="startBtn" class="button">Click here to begin</button>
+  </div>
+
+  <div id="question1" class="screen hidden">
+    <p>Question One: Which one of these is a leaf cutter ant?</p>
+    <div class="images">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjXGBsFMSQzhFNJ36nBGYs06KTdWrdrl86vw&s" id="img1" class="flip-img">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl9M-n5k_kQAR9KyLbYePmuf2I9JjdPsUYCw&s" id="img2" class="flip-img">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkX6lJk2faJqJk635Bmfi4C_DYo6Ba91OWaA&s" id="img3" class="flip-img">
+    </div>
+
+    <p id="result" class="result-text"></p>
+
+    <button id="nextBtn2" class="button">Next Question →</button>
+  </div>
+
+  <div id="question2" class="screen hidden">
+    <p>Question Two: Which statement is true?</p>
+    
+    <div class="q2-container">
+      <div class="buttons">
+        <button id="btn1" class="button">1. They can carry 50x their weight</button>
+        <button id="btn2" class="button">2. They eat the leaves they cut</button>
+        <button id="btn3" class="button">3. They are poisonous</button>
+      </div>
+
+      <img class="q2" src="https://png.pngtree.com/png-vector/20220902/ourmid/pngtree-ant-animal-colored-cartoon-illustration-picture-image-marching-vector-png-image_48330640.jpg"/>
+    </div>
+
+    <p id="result2" class="result-text"></p>
+
+    <button id="nextBtn3" class="button">Next Question →</button>
+  </div>
+
+  <div id="question3" class="screen hidden">
+    <p>Question Three: Where do leaf cutter ants live?</p>
+
+    <div class="q3-container">
+      <div class="buttons">
+        <button id="btn4" class="button">1. Africa </button>
+        <button id="btn5" class="button">2. Central America</button>
+        <button id="btn6" class="button">3. Southeast Asia</button>
+      </div>
+
+      <img class="q3" src="https://t3.ftcdn.net/jpg/04/99/07/68/360_F_499076812_XS8UnyqkM7aEb7B3NegUkcMx6TuVuJqG.jpg"/>
+    </div>
+    <p id="result3" class="result-text"></p>
+
+    <button id="nextBtn4" class="button">Next Question →</button>
+  </div>
+
+  <div id="question4" class="screen hidden">
+    <p>Question Four: True or false: Leaf cutter ants are majority male</p>
+    <div class="q3-container">
+      <div class="buttons">
+        <button id="btn7" class="button">False</button>
+        <button id="btn8" class="button">True</button>
+      </div>
+
+      <img class="q4" src="https://ecdn.teacherspayteachers.com/thumbitem/ANT-CLIPART-Lifecycle-and-Adorable-Ants-1453507289/original-644497-3.jpg"/>
+    </div>  
+
+    <p id="result4" class="result-text"></p>
+
+    <button id="nextBtn5" class="button">Next Question →</button>
+  </div>
+  
+  <div id="question5" class="screen hidden">
+    <p>Question Five: Which statement is true?</p>
+    <div class="q4-container">
+      <div class="buttons">
+        <button id="btn9" class="button">1. Leafcutter ant colonies are big enough for a human to stand in one</button>
+        <button id="btn10" class="button">2. Leafcutter ants are carnivorous</button>
+        <button id="btn11" class="button">3. Leafcutter ant colonies have 10 castes </button>    
+      </div>
+
+      <img class="q5" src="https://www.flapest.com/wp-content/uploads/2018/10/florida-anthill.jpg"/>
+    </div>
+
+    <p id="result5" class="result-text"></p>
+
+    <button id="nextBtn6" class="button">Next Question →</button>
+  </div>
+        
+  <div id="question6" class="screen hidden">
+    <p>Question Six: Which is the best bugs related movie ?</p>
+    <div class="buttons">
+      <img src="https://m.media-amazon.com/images/I/71gN7I-9cwL._AC_UF894,1000_QL80_.jpg" id="img4" class="flip-img">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY1edFZJj-5csf_tI88c0cHxq5BHRfzMBWpA&s" id="img5" class="flip-img">
+      <img src="https://lumiere-a.akamaihd.net/v1/images/p_abugslife_19869_f035d6d4.jpeg" id="img6" class="flip-img">
+    </div>
+
+    <p id="result6" class="result-text"></p>
+
+    <button id="nextBtn7" class="button">Next Question →</button>
+  </div> 
+  
+  <div id="finalScreen" style="display:none;">
+    <h1>Your Score:</h1>
+   <p id="finalScore"></p>
+  </div>
+
+    
+    </div>
+  </div>
+
+</div>
+
+<img src="https://images.emojiterra.com/google/android-11/512px/1f41c.png" class="ant">
+<img src="https://images.emojiterra.com/google/android-11/512px/1f41c.png" class="ant">
+<img src="https://images.emojiterra.com/google/android-11/512px/1f41c.png" class="ant">
+<img src="https://images.emojiterra.com/google/android-11/512px/1f41c.png" class="ant">
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
